@@ -1,0 +1,4 @@
+Extracted from the supplied mohammadkhani.rar archive.
+Included: maincode.m, supporting MATLAB functions, a1.csv-a4.csv, and two original PNG figures.
+Excluded: maincode.asv (autosave), Untitled.m (scratch/duplicate analysis script), and h.m (unreferenced one-line helper).
+The main script was minimally adjusted to resolve paths relative to the project folder and use readmatrix.
