@@ -52,6 +52,34 @@ The principal settings are at the top of `maincode.m`: `O_L` (retained samples),
 - The 1–90 Hz filter settings should be checked against the ECG acquisition protocol and the intended analysis; do not assume they are universally appropriate.
 - The code has not been independently executed/validated in MATLAB as part of this packaging step.
 
+## Contributing
+
+Contributions are welcome!
+
+This project is open to developers, biomedical engineers, students, and researchers interested in ECG signal processing and classification.
+
+You can contribute by:
+
+- Improving ECG preprocessing and filtering methods.
+- Exploring ECG-specific feature extraction techniques.
+- Implementing and comparing classification algorithms.
+- Improving model evaluation and validation.
+- Sharing research papers and scientific references.
+- Reporting bugs and suggesting new features.
+
+### How to Get Involved
+
+1. Check the [open Issues](../../issues) for existing tasks.
+2. Share your ideas through [GitHub Discussions](../../discussions).
+3. Comment on an Issue before starting substantial work.
+4. Fork the repository and create a branch.
+5. Submit a Pull Request with a clear description of your changes.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting your contributions.
+
+Every contribution, whether technical or research-oriented, is appreciated!
+
+
 ## Data and license
 
 The four CSV files and two figures are retained from the supplied archive. Confirm that you have permission to publish the data. No license was present in the source archive; add one only after confirming the rights to do so.
